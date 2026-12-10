@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hi, I'm Cordoba | IT Support & Electronics Technician
 
-<!--
-**LautaroCordoba/LautaroCordoba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I run on structured troubleshooting and clear communication. For four years I ran my own server and support project for a community of around 2,500 users, handling tickets, permissions, and after-sales support.
 
-Here are some ideas to get you started:
+Growing in the IT world, one ticket at a time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I have a technical background in electronics and a 168-hour IT Support training with Pampa Energía, Novatium and NCR Atleos. My focus is incident management (ITSM), network fundamentals, and remote support, with a path toward a Computer Science degree at UNAHUR.
+
+## 🔧 What I've done
+
+🖥️ **User & server support**
+Managed hosted servers, set up a ticketing system, and designed 3 access levels by service.
+
+⚡ **Electrical maintenance**
+Maintained three-phase motors and replaced components at a textile factory.
+
+🤖 **Automation**
+Built automated flows that answer customers and route inquiries to a person.
+
+## 🎓 Learning
+
+- 📡 **IT Technical Support** (168 h): Pampa Energía, Novatium and NCR Atleos, in the program of Fundación Pampa Energía & Pescar
+  - Technical (84 h): incident management and SLAs (ITSM), structured troubleshooting, network fundamentals and diagnostics, KCS, cybersecurity
+  - Professional (84 h): customer experience, user psychology and emotional management, assertive communication, corporate ethics
+- 🔧 **Electronics Technician**: E.E.S.T. N.º 1 (2018 – 2025)
+- 🏫 **Computer Science degree**: UNAHUR, university preparation course
+- 💻 **Self-taught tools**: networking (TCP/IP, DHCP, DNS, NAT), ticketing with InvGate, remote support, MySQL, Python, C and C++
+
+## 🔗 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/lautarocordoba)
